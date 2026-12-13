@@ -2,9 +2,9 @@
 
 Every fish you hook can become the bait: instead of reeling it in, you FEED it — let it run on slack so the next fish up the food chain swallows it, strike to move the hook into the bigger fish, and climb from a 5c Lanternfish to a 2,700c Drowned King on one line, as long as the line holds.
 
-[![make.fun bounty](https://make.fun/api/badges/best-fishing-game-20261213-1200/bounty.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
-[![make.fun entry](https://make.fun/api/badges/best-fishing-game-20261213-1200/entry.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
-[![make.fun](https://make.fun/api/badges/best-fishing-game-20261213-1200/makefun.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+[![make.fun · best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![rank](https://make.fun/badge/best-fishing-game-20261213-1200/yuumu2/best-fishing-game-20261213-1200/rank.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
+[![reward](https://make.fun/badge/best-fishing-game-20261213-1200/yuumu2/best-fishing-game-20261213-1200/reward.svg)](https://make.fun/bounty/best-fishing-game-20261213-1200?utm_source=github&utm_medium=readme&utm_campaign=best-fishing-game-20261213-1200)
 
 **Competition:** [make.fun/bounty/best-fishing-game-20261213-1200](https://make.fun/bounty/best-fishing-game-20261213-1200)
 
